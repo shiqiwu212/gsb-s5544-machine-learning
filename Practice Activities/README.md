@@ -25,3 +25,4 @@
 - [Practice Activity 13-2: Ensemble Methods](https://github.com/shiqiwu212/gsb-s5544-machine-learning/tree/main/Practice%20Activities/Practice%20Activity%2013-2%20-%20Ensemble%20Methods)
 
 - [Practice Activity 14-1: Bagging and Boosting](https://github.com/shiqiwu212/gsb-s5544-machine-learning/tree/main/Practice%20Activities/Practice%20Activity%2014-1%20-%20Bagging%20and%20Boosting)
+- [Practice Activity 14-2: K-Means Clustering](https://github.com/shiqiwu212/gsb-s5544-machine-learning/tree/main/Practice%20Activities/Practice%20Activity%2014-2%20-%20K-Means%20Clustering)
